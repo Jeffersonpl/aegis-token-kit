@@ -1,0 +1,24 @@
+{
+  "name": "aegis-token-kit",
+  "version": "0.1.0",
+  "description": "ERC-20 token kit with a flash-loan-safe holder reward program, claim dApp and testnet-first deploy scripts.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "dapp:vendor": "node scripts/vendor-dapp.js",
+    "dapp:serve": "npx --yes http-server@14.1.1 dapp -p 5173 -c-1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^4.9.6",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5",
+    "ethers": "^6.15.0"
+  }
+}

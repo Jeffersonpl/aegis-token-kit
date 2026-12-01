@@ -1,0 +1,10 @@
+{
+  "name": "Example Token",
+  "symbol": "EXT",
+  "cap": "1200000000",
+  "initialSupply": "900000000",
+  "initialOwner": "",
+  "maxMintPerTx": "10000000",
+  "periodDays": 365,
+  "rewardBps": [500, 500, 500, 50, 50]
+}
